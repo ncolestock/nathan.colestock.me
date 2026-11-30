@@ -370,7 +370,14 @@ def _patched_getaddrinfo(host, port, family=0, type=0, proto=0, flags=0):
             sysres = None
         forced = any(tok in orig for tok in ("youtube", "googlevideo", "ytimg", "ggpht"))
         if bad or forced:
-            ip = _resolve(orig)
+            try:
+                ip = _resolve(orig)
+            except (FileNotFoundError, subprocess.CalledProcessError, OSError):
+                # No dig on this machine (or 1.1.1.1 unreachable): fall back
+                # to the system answer when it is not a sinkhole.
+                if sysres and not bad:
+                    return sysres
+                raise
             return _REAL_GETADDRINFO(ip, port, family, type, proto, flags)
         return sysres
     return _REAL_GETADDRINFO(host, port, family, type, proto, flags)

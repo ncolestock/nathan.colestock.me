@@ -8,9 +8,12 @@ Rules: High only if A (Schedule preacher=Nathan AND title matches YT or manuscri
 
 | Date | Title | Scripture | YT video id + URL | Manuscript Drive id/URL | Confidence | Evidence |
 |------|-------|-----------|-------------------|-------------------------|------------|----------|
+| 2026-11-22 | Signed, Sealed (and Broken) | Nehemiah 10 | `sL68BmALWBo` https://www.youtube.com/watch?v=sL68BmALWBo (upload 2026-11-29) | `1ZZ1-1aepo2iP3XG5Rxy2JKrgTsV1g8km` https://docs.google.com/document/d/1ZZ1-1aepo2iP3XG5Rxy2JKrgTsV1g8km/edit (26-11-15 - Neh 10 - Nehemiah 10.docx, "Signed, Sealed, and Broken") | High | YT description + CTK podcast feed: "Sermon by Nathan Colestock on Nehemiah 10, recorded on November 22, 2026"; christtheking.build lists Nathan |
+| 2026-11-01 | Confess the Real Story | Nehemiah 9 | `qFONSIcflug` https://www.youtube.com/watch?v=qFONSIcflug (upload 2026-11-21) | Outline only: `10XZWTS_ty3gkVBzG7XKf4b7zG8BhUUdHFkVsW6z_ZD0` (Google Doc "Nehemiah 9 Sermon") | High | YT description + CTK podcast feed: "Sermon by Nathan Colestock on Nehemiah 9, recorded on November 1, 2026" |
 | 2026-09-03 (conf.) | You're Responsible for Results \| Nathan Colestock | (conference) | `XWFN1tOMtzA` https://www.youtube.com/watch?v=XWFN1tOMtzA | — | High | **C** YT title names Nathan; allowed Men's Pre-conference |
 | 2026-08-09 | From Confusion to Obedience | Nehemiah 8:9–18 | `qxz1pWA9Pz4` https://www.youtube.com/watch?v=qxz1pWA9Pz4 (upload 2026-08-12) | `1fby4xjNLw_lzWkq78UORSB2Iy0YOwYUp` https://drive.google.com/file/d/1fby4xjNLw_lzWkq78UORSB2Iy0YOwYUp/view (PDF; Nathan-owned Feed the sheep; no “Preached by” header in PDF) | High | **A** Schedule preacher=Nathan; title matches YT + MS |
 | 2026-07-19 | From Ignorance to Repentance (MS: Ignorance to Understanding) | Nehemiah 8:1–8 | `54TjQV6PbLc` https://www.youtube.com/watch?v=54TjQV6PbLc (upload 2026-07-28) | `1tUJkbH2SilGimPLFH34009S2ckOqw2xT` https://drive.google.com/file/d/1tUJkbH2SilGimPLFH34009S2ckOqw2xT/view (.pages; unread header—mime unsupported) | High | **A** Schedule preacher=Nathan Neh 8:1–8; MS filename/scripture + YT title align |
+| 2026-06-28 | What Should I Do When I Am Mistreated? | Psalm 4 | `DPzC07r0jmU` https://www.youtube.com/watch?v=DPzC07r0jmU (upload 2026-07-07) | `.pages` "Rest and Repentance (Psalm 4)" `1sl8BifXadno22y-Gsg9JQqAn9GYZvZyX` (unreadable); service guide notes in Doc `1_IPz82DGHzxNjn81-5KZjt3MGS89eo-vQoblN8Ic-BI` | High | CTK podcast feed: "Sermon by Nathan Colestock, recorded on June 28, 2026"; Schedule 06-28 preacher=Nathan (guide mislabels text "Nehemiah 8"; notes and video = Psalm 4) |
 | 2026-06-07 | Beware men like Tobiah… / Guard the Gates! | Nehemiah 6:15–7:73 | `FIjsQgPxYcs` https://www.youtube.com/watch?v=FIjsQgPxYcs (upload 2026-06-15) | Preferred: `14WxLXt6LAuJFjY2cSgnaWM6ot5fUEtF3` https://drive.google.com/file/d/14WxLXt6LAuJFjY2cSgnaWM6ot5fUEtF3/view (copy edited); also `1SMHkhs8JpgyRCuY70EX34y1SVk9tOLK1` (filename year typo 25-06-07) | High | **A** Schedule Nathan; YT title = MS main point |
 | 2026-05-24 | Avoid Sabotage by Being Sober Minded / How to Avoid Sabotage | Nehemiah 6:1–14 | `pDdyDifCWiA` https://www.youtube.com/watch?v=pDdyDifCWiA (upload 2026-05-28) | `1Zy7Y3DBzFXpqdHymVs3pwGC3vn450DcR` https://drive.google.com/file/d/1Zy7Y3DBzFXpqdHymVs3pwGC3vn450DcR/view ; PDF `1W7pXf1js2PDHKgmaiCkkax-R1rWbJvdw` | High | **A+B** Schedule Nathan; header “Preached by Nathan Colestock — May 24, 2026 · CTK Stillwater” |
 | 2026-04-05 | The Resurrection Means Jesus Is King of Everything | Psalm 2 | `whJ2K55b0kU` https://www.youtube.com/watch?v=whJ2K55b0kU (upload 2026-04-14) | `1AMBM78CYAgijsjjPaivwH5-RAwt1qu9i` https://drive.google.com/file/d/1AMBM78CYAgijsjjPaivwH5-RAwt1qu9i/view ; PDF `1dawkyydT9d1vrhJIDKR_lJY-G0ZMB9Jm` | High | **A+B+C** Schedule Easter Nathan; MS header; YT title has Nathan Colestock |
@@ -27,7 +30,7 @@ Rules: High only if A (Schedule preacher=Nathan AND title matches YT or manuscri
 | 2025-02-23 | All Hands on Deck | Ezra 1–2 | `u4l5NRBPx2E` https://www.youtube.com/watch?v=u4l5NRBPx2E (upload 2025-04-23) | `1Rc-3D8S2aPJfiE9WKPNYZ5RYaG6MXyj2` https://drive.google.com/file/d/1Rc-3D8S2aPJfiE9WKPNYZ5RYaG6MXyj2/view (full); stub `1KooSMSkN2oriNiFVaALV1H-Asy12rdq7` | High | **A+B+C** Schedule Nathan; MS header; YT title has Nathan Colestock |
 | 2025-02-09 | Learning to Live in the Story of Ezra–Nehemiah | Ezra–Nehemiah overview | `oH8vYkFo_Kc` https://www.youtube.com/watch?v=oH8vYkFo_Kc (upload 2025-04-30) | `1uTVBf_whP46FjM92W0Zhhg511NaSqYjC` https://drive.google.com/file/d/1uTVBf_whP46FjM92W0Zhhg511NaSqYjC/view | High | **A+B+C** Schedule “Ezra-Nehemiah: Overview”; MS header “Preached by Nathan Colestock — February 9, 2025 · CTK”; YT title has Nathan |
 
-**Count: 18 confirmed.**
+**Count: 21 confirmed.** (Updated 2026-11-30 CT: added Nehemiah 10, Nehemiah 9, and Psalm 4 from the CTK podcast feed / YouTube descriptions.)
 
 ---
 
@@ -54,7 +57,7 @@ Rules: High only if A (Schedule preacher=Nathan AND title matches YT or manuscri
 
 | Item | Notes |
 |------|-------|
-| Schedule **2026-06-28** preacher=Nathan, sermon “Neh 8” | No manuscript dated 06-28; YT Neh 8 videos align with **07-19** and **08-09** instead. Likely superseded split—do not publish until Nathan confirms |
+| ~~Schedule **2026-06-28** preacher=Nathan~~ | RESOLVED 2026-11-30: Psalm 4, “What Should I Do When I Am Mistreated?” (`DPzC07r0jmU`); CTK feed names Nathan. Now confirmed above. |
 | `1sl8BifXadno22y-Gsg9JQqAn9GYZvZyX` Rest and Repentance (Psalm 4).pages in Feed the sheep | Nathan-owned folder, but Schedule has no Nathan+Psalm 4 preach row; .pages header unreadable via tools. Need Nathan confirm before include |
 | `1vHbzPvgWPkk6XRgSl7FB_4kHMwEUPwBh` Nehemiah 5.pdf | Snippet content looks like Neh **4** “Pray lots / work hard”; prefer dated docx with Nathan header for Neh 5 / Neh 4. Treat as draft/misnamed—not a separate catalog row |
 | Future Schedule Nathan slots without titles (2026-10-25 Neh 12:27–47; 2026-11-22 Neh 13; 2026-11-29 Summary; blank 2027 dates) | Planned only—no YT/MS yet |

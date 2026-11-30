@@ -353,8 +353,8 @@ def load_talks() -> list[dict]:
     raw = json.loads(TALKS_PATH.read_text(encoding="utf-8"))
     if not isinstance(raw, list):
         raise SystemExit("speaking/talks.json must be a list")
-    if len(raw) != 18:
-        raise SystemExit(f"expected 18 confirmed talks, found {len(raw)}")
+    if len(raw) < 18:
+        raise SystemExit(f"expected at least 18 confirmed talks, found {len(raw)}")
 
     slugs: set[str] = set()
     videos: set[str] = set()

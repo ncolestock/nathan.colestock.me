@@ -19,6 +19,9 @@ Then build: `python3 scripts/build_speaking.py`
 | how-can-i-start-building | `how-can-i-start-building.docx` |  |
 | learning-to-live-in-the-story | `learning-to-live-in-the-story.docx` |  |
 | make-war-not-peace | `make-war-not-peace.docx` |  |
+| signed-sealed-and-broken | `26-11-15 - Neh 10 - Nehemiah 10.docx` (Drive `1ZZ1-1aepo2iP3XG5Rxy2JKrgTsV1g8km`) | Manuscript; drop Worship Service Guide outline block; his section titles → h2. Light copy-edit. |
+| confess-the-real-story | `cues` | Only a sketch outline exists (Doc `10XZWTS_ty3gkVBzG7XKf4b7zG8BhUUdHFkVsW6z_ZD0`); reading built from video cues, outline used for headings. |
+| what-should-i-do-when-i-am-mistreated | `cues` | .pages manuscript unreadable; reading built from video cues; REST headings from the June 28 service-guide notes. |
 | youre-responsible-for-results | `cues` | No manuscript on hand; cue/prior reading. |
 | pray-lots-work-hard | `pray-lots-work-hard-from-cues.txt` | Cue-derived prose (docx was scripture-only). Flat paragraphs. |
 | put-your-name-on-something | `put-your-name-on-something.docx` | First Draft only; skip outline/duplicates/Lord's Supper; short Title Case h2s; strip chrome. |
