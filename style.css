@@ -339,6 +339,22 @@
 
   article .body p { margin: 0 0 1.25em; }
   article .body p:first-of-type { margin-top: 0; }
+  article .body blockquote {
+    margin: 0 0 1.15em;
+    padding: 0 0 0 1.15em;
+    border-left: 2px solid var(--accent);
+    color: var(--ink-soft);
+  }
+  article .body blockquote p { margin: 0 0 0.7em; }
+  article .body blockquote p:last-child { margin-bottom: 0; }
+  article .body blockquote + blockquote { margin-top: -0.35em; }
+  article .body ol {
+    margin: 0 0 1.35em;
+    padding-left: 1.35em;
+  }
+  article .body ol li { margin: 0 0 0.85em; }
+  article .body ol li:last-child { margin-bottom: 0; }
+  article .body ol li p { margin: 0; }
   strong { font-weight: 700; }
   em.scripture { color: var(--accent-deep); font-style: italic; }
 
